@@ -9,6 +9,14 @@
    "tipo": "compra",
    "texto": "COMPRA AHORA (SEMANAL)",
    "precio": 0.9321
+  },
+  {
+   "t": 1796330672733,
+   "tipo": "compra",
+   "texto": "COMPRA AHORA (RSI 65, volumen 4.0x)",
+   "precio": 0.8627
   }
- ]
+ ],
+ "ultima_senal": 1796328600000,
+ "ultima_alerta_precio": 0.8627
 }
