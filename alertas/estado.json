@@ -1,8 +1,8 @@
 {
  "update_id": 257833264,
  "ultimo_dia_revisado": "2026-12-07",
- "sem_ultima_senal": 1795219200000,
- "sem_ultima_alerta_precio": 0.9321,
+ "sem_ultima_senal": 1796601600000,
+ "sem_ultima_alerta_precio": 0.7875,
  "historial": [
   {
    "t": 1795308942913,
@@ -15,6 +15,12 @@
    "tipo": "compra",
    "texto": "COMPRA AHORA (RSI 65, volumen 4.0x)",
    "precio": 0.8627
+  },
+  {
+   "t": 1796689984270,
+   "tipo": "compra",
+   "texto": "COMPRA AHORA (SEMANAL)",
+   "precio": 0.7875
   }
  ],
  "ultima_senal": 1796328600000,
