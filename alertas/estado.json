@@ -1,8 +1,8 @@
 {
  "update_id": 257833264,
  "ultimo_dia_revisado": "2026-12-08",
- "sem_ultima_senal": 1796601600000,
- "sem_ultima_alerta_precio": 0.7875,
+ "sem_ultima_senal": 1796688000000,
+ "sem_ultima_alerta_precio": 0.7892,
  "historial": [
   {
    "t": 1795308942913,
@@ -21,6 +21,12 @@
    "tipo": "compra",
    "texto": "COMPRA AHORA (SEMANAL)",
    "precio": 0.7875
+  },
+  {
+   "t": 1796776607700,
+   "tipo": "compra",
+   "texto": "COMPRA AHORA (SEMANAL)",
+   "precio": 0.7892
   }
  ],
  "ultima_senal": 1796328600000,
